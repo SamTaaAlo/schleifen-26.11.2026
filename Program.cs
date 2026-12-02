@@ -41,8 +41,14 @@ namespace MyProject
             int player2_versuche = 1;
             string gewinner = "";
 
-            zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
-            
+            while ( true )
+            {
+                zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
+
+                if ( zahl <= 10 ) break;
+
+                Console.WriteLine("Zahl ist über 10. sei nicht unfair!"); 
+            }
 
             while (true)
             {
@@ -58,7 +64,14 @@ namespace MyProject
                 player1_versuche++;
             }
 
-            zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
+            while ( true )
+            {
+                zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
+
+                if ( zahl <= 10 ) break;
+
+                Console.WriteLine("Zahl ist über 10. sei nicht unfair!"); 
+            }
             
 
             while (true)
