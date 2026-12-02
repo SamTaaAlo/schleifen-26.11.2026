@@ -39,8 +39,7 @@ namespace MyProject
             int zahl;
             int player1_versuche = 1;
             int player2_versuche = 1;
-            bool input_wiederholen = true;
-            bool richtige_zahl = false;
+            string gewinner = "";
 
             zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
             
@@ -56,7 +55,35 @@ namespace MyProject
                 }
 
                 Console.WriteLine("");
+                player1_versuche++;
             }
+
+            zahl = input_to_int("gib eine zahl ein die dein freund erraten soll: ");
+            
+
+            while (true)
+            {
+                input = input_to_int("Ratte die Zahl: ");
+
+                if ( input == zahl )
+                {
+                    Console.WriteLine("Richtig erraten! mit " + player2_versuche + " versuche!");
+                    break;
+                }
+
+                Console.WriteLine("");
+                player2_versuche++;
+            }
+
+            if ( player1_versuche != player2_versuche ) gewinner = (player1_versuche < player2_versuche) ? "Spieler 1" : "Spieler 2";
+
+            else
+            {
+                Console.Write("unentschieden. gleiche anzahl von versuchen");
+                return;
+            }
+
+            Console.WriteLine("Spieler " + gewinner + " hat gewonnen!");
         }
 
         static int input_to_int(string frage)
