@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Schleifen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+437da11e79f2457beceb09d96aa2bce7f9b81060")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a93fd2604af67d1785e2f7293da4a64d79042dc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Schleifen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Schleifen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

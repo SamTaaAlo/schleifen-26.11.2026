@@ -7,7 +7,7 @@ namespace MyProject
     {
         static void Main(string[] args)
         {
-            Aufgabe2();
+            Aufgabe3();
         }
 
         static void Aufgabe1()
@@ -97,6 +97,33 @@ namespace MyProject
             }
 
             Console.WriteLine("Spieler " + gewinner + " hat gewonnen!");
+        }
+
+        static void Aufgabe3()
+        {
+            int input;
+            int anzahl_noten;
+            int summe = 0;
+            double durchschnitt = 0;
+
+            anzahl_noten = input_to_int("gib an wie viele Noten du berechnen möchtest: ");
+
+            for ( int i = 0 ; i < anzahl_noten ; i++ )
+            {
+                while( true)
+                {
+                    input = input_to_int("gib die " + (i + 1) + ". Note ein: ");
+
+                    if ( input <= 6 && input >= 1 ) break;
+                }
+
+                summe += input;
+            }
+
+            
+            durchschnitt = (double)summe / (double)anzahl_noten;
+
+            Console.WriteLine("Dein Durchschnitt ist: " + durchschnitt);
         }
 
         static int input_to_int(string frage)
